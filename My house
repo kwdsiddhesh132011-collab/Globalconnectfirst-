@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Home Website</title>
+    <style>
+        /* Base Styles */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f7fafc;
+            color: #2d3748;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth; /* Smooth scrolling when clicking nav links */
+        }
+
+        /* Header / House Name */
+        header {
+            background-color: #2c3e50; /* Elegant slate gray */
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            letter-spacing: 1px;
+        }
+        header p {
+            margin: 8px 0 0 0;
+            color: #cbd5e0;
+            font-style: italic;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #34495e;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li a {
+            display: block;
+            color: #ecf0f1;
+            text-align: center;
+            padding: 15px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        nav ul li a:hover {
+            background-color: #16a085; /* Beautiful teal highlight */
+            color: white;
+        }
+
+        /* Container & Cards */
+        .container {
+            max-width: 850px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            scroll-margin-top: 70px; /* Prevents header from covering content when jumping */
+        }
+        h2 {
+            color: #16a085;
+            border-bottom: 2px solid #edf2f7;
+            padding-bottom: 8px;
+            margin-top: 0;
+        }
+
+        /* Image Gallery */
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        .house-photo {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+            border: 3px solid #fff;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #2c3e50;
+            color: white;
+            font-size: 0.9em;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HOUSE NAME HEADER -->
+    <header>
+        <!-- Change "Sweet Home" to your actual house name! -->
+        <h1>Matoshree Villa</h1>
+        <p>Where Love Resides & Memories Are Created</p>
+    </header>
+
+    <!-- NAVIGATION BAR -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <div class="container">
+
+        <!-- HOME SECTION -->
+        <div id="home" class="card">
+            <h2>Welcome to My Home</h2>
+            <p>Welcome to our humble abode! This website is a small dedication to the place where my family lives, grows, and shares beautiful moments together. A house is built of bricks and beams, but a home is made of hopes and dreams.</p>
+            
+            <div class="gallery">
+                <!-- Placeholder image for a cozy house setup. Swap with your own picture file name later! -->
+                <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?w=600" alt="Beautiful Cozy Room" class="house-photo">
+            </div>
+        </div>
+
+        <!-- ABOUT SECTION -->
+        <div id="about" class="card">
+            <h2>House Information</h2>
+            <p>Our home is designed to be comfortable, warm, and inviting. It is a place full of happiness, laughter, and peace.</p>
+            
+            <h3>Key Details:</h3>
+            <ul>
+                <li><strong>Special Spaces:</strong> A warm living room for family gatherings, a quiet study corner, and a small veranda filled with plants.</li>
+                <li><strong>Favorite Spots:</strong> The balcony/garden area where we enjoy evening tea and watch the sunset.</li>
+                <li><strong>Atmosphere:</strong> Calm, green, bright, and always welcoming to friends and guests.</li>
+            </ul>
+        </div>
+
+        <!-- CONTACT SECTION -->
+        <div id="contact" class="card">
+            <h2>Contact & Location</h2>
+            <p>If you're ever planning to visit us, here is how you can get in touch:</p>
+            <p><strong>📍 Address:</strong> Plot No. 12, Green View Colony, Near Main Park, City Square</p>
+            <p><strong>📞 Phone:</strong> +91 98765 43210</p>
+            <p><strong>✉️ Email:</strong> family@ourhome.com</p>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Personal Home Project | Created by Me</p>
+    </footer>
+
+</body>
+</html>
